@@ -1,0 +1,13 @@
+.bubble .answer{color:#34443b;font-size:13px;line-height:1.75;overflow-wrap:anywhere}
+.bubble .answer p{margin:7px 0;white-space:normal;color:inherit}
+.bubble .answer h1,.bubble .answer h2,.bubble .answer h3,.bubble .answer h4,.bubble .answer h5,.bubble .answer h6{margin:16px 0 7px;color:#283b31;font-family:Manrope,sans-serif;line-height:1.35}
+.bubble .answer h1{font-size:19px}.bubble .answer h2{font-size:17px}.bubble .answer h3{font-size:15px}.bubble .answer h4,.bubble .answer h5,.bubble .answer h6{font-size:13px}
+.bubble .answer ul,.bubble .answer ol{margin:8px 0;padding-left:23px}
+.bubble .answer li{margin:3px 0;padding-left:3px}
+.bubble .answer li::marker{color:#5c8068}
+.bubble .answer pre{overflow-x:auto;margin:11px 0;padding:12px 14px;border:1px solid #e2e7df;border-radius:9px;background:#f5f7f3;color:#35483c;font-size:11px;line-height:1.6}
+.bubble .answer pre code{padding:0;border:0;background:none;color:inherit;white-space:pre}
+.bubble .answer code{padding:1px 5px;border-radius:4px;background:#edf2ed;color:#3e6a50;font-family:Consolas,monospace;font-size:.92em}
+.bubble .answer strong{color:#293b31}
+.user .bubble .answer{color:#f7faf7}
+.user .bubble .answer strong,.user .bubble .answer h1,.user .bubble .answer h2,.user .bubble .answer h3,.user .bubble .answer h4,.user .bubble .answer h5,.user .bubble .answer h6{color:#fff}

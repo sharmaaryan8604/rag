@@ -1,0 +1,19 @@
+# Environment variables & API keys
+.env
+.env
+backend/.env
+# Python environments & caches
+venv/
+.venv/
+__pycache__/
+*.pyc
+# OS & editor files
+.DS_Store
+.vscode/
+backend/.env
+.env
+backend/.env
+.vscode/
+backend/.venv/
+.venv/
+backend/data/chroma/
