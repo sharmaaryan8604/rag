@@ -17,3 +17,6 @@ backend/.env
 backend/.venv/
 .venv/
 backend/data/chroma/
+
+node_modules/
+frontend/node_modules/
